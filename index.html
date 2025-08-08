@@ -1,0 +1,24 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Area Of A Circle</title>
+</head>
+<body>
+
+    <p id="demo"></p>
+
+    <script>
+        let r = parseFloat(prompt("Enter the value of the radius:"));
+        
+        if (isNaN(r)) {
+            document.getElementById("demo").innerHTML = "Invalid input. Please input numeric values only!";
+        } else {
+            let a = Math.PI * r * r;
+            document.getElementById("demo").innerHTML = "The value of A is " + a.toFixed(2) + ".";
+        }
+    </script>
+
+</body>
+</html>
